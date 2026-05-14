@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:jee="http://www.springframework.org/schema/jee" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/jee http://www.springframework.org/schema/jee/spring-jee.xsd"> 
+        
+        <!-- bean definitions here -booking setter injection-->
+
+             <bean id="booking" class="com.ibm.spring_core_technology.setter_injection.Booking">
+             
+             <property name="orderId" value="777665"/>
+              <property name="productName" value="nokia-mobile"/>
+               <property name="customerName" value="ankush-mishra"/>
+                <property name="productQuantity" value="2"/>
+             </bean>
+
+
+                  <!-- laptop constructor injection-->
+
+                <bean id="laptop" class="com.ibm.spring_core_technology.constructor_injection.Laptop">
+                <constructor-arg name="id" value="2341"/>
+                <constructor-arg name="name" value="hp"/>
+                <constructor-arg name="color" value="silver"/>
+                <constructor-arg name="price" value="450000"/>
+                </bean>
+
+</beans>
